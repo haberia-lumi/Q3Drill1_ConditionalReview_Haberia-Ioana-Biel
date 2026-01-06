@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+   <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+   <title>Simple Average Finder</title>
+
+   <style>
+        body {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: #e8ecef;
+            color: #e453cc;
+            text-align: center;
+        }
+
+        #div1 {
+            background: linear-gradient(135deg, #edd9eb, #faf0f9);
+            border-radius: 20px;
+            padding: 30px;
+            max-width: 500px;
+            margin: 50px auto;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        input {
+            width: 80%;
+            padding: 10px;
+            border-radius: 10px;
+            border: 1px solid #c0a0b6;
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+
+        button {
+            background-color: #a54a99;
+            color: #fff;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #85377d;
+        }
+
+        #result {
+            background: linear-gradient(to right, #e0c8df, #f9e0f2);
+            border-radius: 20px;
+            margin: 20px auto;
+            padding: 20px;
+            text-align: center;
+            font-size: 16px;
+            color: #2f3e4d;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+            white-space: pre-wrap;
+        }
+
+        .pass {
+            color: #2b7a78;
+            font-weight: bold;
+        }
+
+        .fail {
+            color: #d9534f;
+            font-weight: bold;
+        }
+   </style>
+</head>
+<body>
+    <div id="div1">
+        <h1>Simple Average Finder</h1>
+        <br>
+        
+        <h4>Score 1</h4>
+        <input type="number" id="score1" placeholder="Enter your grade"/>
+        <br><br>
+        
+        <h4>Score 2</h4>
+        <input type="number" id="score2" placeholder="Enter your grade"/>
+        <br><br>
+
+        <button type="submit" py-click="adding_numbers">Compute Average</button>
+        <br><br>
+
+        <div id="result"></div>
+        <br>
+    </div>
+
+    <script type="py" src="main.py"></script>
+</body>
+</html>
